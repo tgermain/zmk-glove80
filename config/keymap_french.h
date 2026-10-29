@@ -75,7 +75,7 @@
 #define FR_L    L    // L
 #define FR_M    SEMI // M
 #define FR_UGRV SQT  // ù
-#define FR_ASTR STAR // *
+#define FR_ASTR (ZMK_HID_USAGE(HID_USAGE_KEY, HID_USAGE_KEY_KEYBOARD_BACKSLASH_AND_PIPE)) // *
 // Row 4
 #define FR_LABK NUBS // <
 #define FR_W    Z    // W

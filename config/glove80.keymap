@@ -205,7 +205,7 @@ From https://github.com/moergo-sc/zmk/blob/main/app/boards/arm/glove80/glove80.d
             bindings = <
 &trans  &trans          &trans      &kp C_PREV  &kp C_NEXT                                                                                            &kp C_MUTE  &kp C_VOL_DN    &kp C_VOL_UP    &none           &trans
 &trans  &kp F1          &kp F2      &kp F3      &kp F4      &kp F5                                                                      &kp F6        &kp F7      &kp F8          &kp F9          &kp F10         &kp F11
-&trans  &kp FR_LABK     &kp FR_AT   &kp FR_LCBR &kp FR_RCBR &kp FR_PIPE                                                                 &kp FR_UNDS   &kp FR_7    &kp FR_8        &kp FR_9        &kp FR_MINS     &kp F12
+&trans  &kp FR_LABK     &kp FR_AT   &kp FR_LCBR &kp FR_RCBR &kp FR_PIPE                                                                 &kp FR_UNDS   &kp FR_7    &kp FR_8        &kp FR_9        &kp FR_ASTR     &kp F12
 &trans  &kp FR_HASH     &kp FR_DLR  &kp FR_LPRN &kp FR_RPRN &kp FR_GRV                                                                  &kp FR_MINS   &kp FR_4    &kp FR_5        &kp FR_6        &kp FR_PLUS     &trans
 &trans  &kp FR_PERC     &kp FR_CIRC &kp FR_LBRC &kp FR_RBRC &kp FR_TILD     &trans  &trans  &to BASE            &trans  &trans  &trans  &kp KP_EQUAL  &kp FR_1    &kp FR_2        &kp FR_3        &kp FR_BSLS     &trans
 &trans  &trans          &trans     &trans      &trans                      &trans  &trans  &trans              &trans  &trans  &trans                &kp FR_0    &kp FR_DOT       &trans          &trans          &trans
