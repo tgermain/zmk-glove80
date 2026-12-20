@@ -4,7 +4,7 @@ combined/glove80.uf2: config/glove80.keymap
 	nix-build config -o combined
 
 
-build: combined/glove80.uf2
+build: combined/glove80.uf2 viz
 	ls -alh combined/glove80.uf2
 
 flash_all: left_hand_flash righ_hand_flash
