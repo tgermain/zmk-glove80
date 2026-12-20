@@ -218,7 +218,7 @@ parse_config:
     FR_SCLN: ";"
     FR_COLN: ":"
     FR_EXLM: "!"
-    LALT: "AltGr"
+    LALT: "Alt"
     KP_EQUAL: "="
     FR_UGRV: "ù"
     LCTRL: "Ctrl"
